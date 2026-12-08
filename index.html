@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Primeira Homepage</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div id="container">
+
+        <h1 id="topo">Minha Primeira Homepage</h1>
+
+        <p>Olá! Seja bem-vindo à minha página pessoal.</p>
+
+        <hr>
+
+        <section>
+            <h2>Sobre mim</h2>
+
+            <p>Meu nome é Ariel e sou estudante.</p>
+
+            <p>Gosto de tecnologia, programação, esportes e aprender coisas novas.</p>
+
+            <figure>
+                <img src="imagens/ariel_perfil.png" alt="Minha foto de perfil" width="180">
+                <figcaption>Minha foto de perfil</figcaption>
+            </figure>
+
+            <h2>Links</h2>
+
+            <p>
+                <a href="https://www.google.com" target="_blank">
+                    Acessar Google
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" target="_blank">
+                    Baixar arquivo PDF
+                </a>
+            </p>
+
+            <p>
+                <a href="#topo">Voltar ao topo</a>
+            </p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Projetos</h2>
+
+            <ul>
+                <li>Meu primeiro projeto HTML</li>
+                <li>Projeto de JavaScript</li>
+                <li>Projeto de programação</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <h2>Tabela de Contatos</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Email</th>
+                    <th>Telefone</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Ariel</td>
+                    <td>ariel@email.com</td>
+                    <td>(88) 99999-9999</td>
+                </tr>
+
+                <tr>
+                    <td>João</td>
+                    <td>joao@email.com</td>
+                    <td>(88) 98888-8888</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <hr>
+
+        <h2>Formulário de Login</h2>
+
+        <form id="formLogin" onsubmit="validarLogin(event)">
+
+            <label for="user">Usuário:</label>
+            <input type="text" id="user" placeholder="Digite seu usuário">
+
+            <label for="pass">Senha:</label>
+            <input type="password" id="pass" placeholder="Digite sua senha">
+
+            <label for="mensagem">Mensagem:</label>
+            <input type="text" id="mensagem" placeholder="Digite uma mensagem">
+
+            <p id="contador">Quantidade de caracteres: 0</p>
+
+            <button type="submit">Entrar</button>
+
+        </form>
+
+        <hr>
+
+        <h2>Evento de Clique</h2>
+
+        <button type="button" onclick="mostrarMensagem()">
+            Clique aqui
+        </button>
+
+        <p id="resultado"></p>
+
+        <hr>
+
+        <h2>Teste de Envio para Servidor</h2>
+
+        <p>Este formulário envia os dados para o servidor de testes httpbin.</p>
+
+        <form action="https://httpbin.org/post" method="POST">
+
+            <label for="usuario">Usuário:</label>
+            <input type="text" id="usuario" name="usuario">
+
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha">
+
+            <button type="submit">Enviar para o servidor</button>
+
+        </form>
+
+        <footer>
+            <p>Desenvolvido por Ariel - 2026</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
